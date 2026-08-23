@@ -1,0 +1,250 @@
+/*  Chat Layout  */
+
+.chat-container {
+    display: flex;
+    /*  Height is 100% of the main content area, MINUS the 80px header height  */
+    height: calc(100vh - 80px);
+    background-color: #ffffff;
+    /*  We add a border top so there is a clean line under the main header  */
+    border-top: 1px solid var(--border-color);
+}
+
+/*  Left Panel: Chat Sidebar  */
+
+.chat-sidebar {
+    width: 320px;
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.chat-sidebar-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.chat-search {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-main);
+    border-radius: 20px;
+    margin: 0 20px 20px 20px;
+    padding: 8px 16px;
+}
+
+.chat-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.chat-list {
+    flex-grow: 1;
+    overflow-y: auto; /*  Allows the user list to scroll independently  */
+}
+
+.chat-item {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    gap: 12px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s ease;
+    position: relative;
+}
+
+.chat-item:hover {
+    background-color: var(--bg-main);
+}
+
+.chat-item.active {
+    background-color: #f3f4f6; /*  Light grey highlight  */
+    border-left: 4px solid var(--primary-accent); /*  Purple left border indicator  */
+}
+
+.chat-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #d1d5db;
+}
+
+.chat-item-text {
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.chat-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.chat-item-top h4 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.chat-time {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.chat-item-text p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /*  Adds '...' to long message previews  */
+}
+
+.unread-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary-accent);
+    border-radius: 50%;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+}
+
+/*  Right Panel: Chat Main Area  */
+
+.chat-main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.chat-user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chat-user-info h4 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.text-green {
+    color: #10b981;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.chat-actions {
+    display: flex;
+    gap: 16px;
+}
+
+/*  Scrollable message history  */
+.chat-history {
+    flex-grow: 1;
+    padding: 30px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.message {
+    max-width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+
+.message p {
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.msg-time {
+    font-size: 11px;
+    color: var(--text-secondary);
+    margin-top: 6px;
+}
+
+/*  Received messages align to the left and are grey  */
+.message.received {
+    align-self: flex-start;
+}
+
+.message.received p {
+    background-color: var(--bg-main);
+    border-radius: 0 16px 16px 16px; /*  Flat top-left corner  */
+    color: var(--text-primary);
+}
+
+.message.received .msg-time {
+    align-self: flex-end;
+}
+
+/*  Sent messages align to the right and are purple  */
+.message.sent {
+    align-self: flex-end;
+}
+
+.message.sent p {
+    background-color: var(--primary-accent);
+    border-radius: 16px 0 16px 16px; /*  Flat top-right corner  */
+    color: white;
+}
+
+.message.sent .msg-time {
+    align-self: flex-end;
+}
+
+/*  Input area at the bottom  */
+.chat-input-area {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-top: 1px solid var(--border-color);
+    gap: 16px;
+}
+
+.chat-input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.btn-send {
+    background-color: var(--primary-accent);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

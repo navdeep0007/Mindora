@@ -1,0 +1,351 @@
+/*  MINDORA - RESOURCES PAGE Sidebar/header styling is in shared-layout.css  */
+
+/*  RESOURCE MAIN AREA  */
+
+.resource_box {
+    padding: 6px 0 60px;
+}
+
+
+/*  PAGE HEADING  */
+
+.heading {
+    margin-bottom: 26px;
+}
+
+.heading p {
+    line-height: 1.45;
+}
+
+.head {
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: #111827;
+
+    letter-spacing: -0.6px;
+}
+
+.description {
+    font-size: 14px;
+
+    font-weight: 400;
+
+    color: #667085;
+}
+
+
+/*  RESOURCE CARDS GRID  */
+
+.resource_cards {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+
+/*  INDIVIDUAL CARD  */
+
+.card {
+    min-height: 170px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4e7ec;
+
+    border-radius: 12px;
+
+    padding: 16px 17px 14px;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 2px 5px rgba(16, 24, 40, 0.03);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+
+    border-color: #d9dce3;
+
+    box-shadow:
+        0 6px 16px rgba(16, 24, 40, 0.07);
+}
+
+
+/*  FILE TYPE LABEL  */
+
+.card::before {
+    content: "PDF";
+
+    align-self: flex-start;
+
+    padding: 4px 7px;
+
+    background: #fee4e2;
+
+    color: #d92d20;
+
+    border-radius: 4px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    margin-bottom: 12px;
+}
+
+
+/*  DOCX  */
+
+.card:nth-child(2)::before {
+    content: "DOCX";
+
+    background: #dbeafe;
+
+    color: #2563eb;
+}
+
+
+/*  PPTX  */
+
+.card:nth-child(3)::before {
+    content: "PPTX";
+
+    background: #fef0c7;
+
+    color: #ca8a04;
+}
+
+
+/*  ZIP  */
+
+.card:nth-child(4)::before {
+    content: "ZIP";
+
+    background: #f2f4f7;
+
+    color: #475467;
+}
+
+
+/*  PDF  */
+
+.card:nth-child(5)::before,
+.card:nth-child(6)::before {
+    content: "PDF";
+
+    background: #fee4e2;
+
+    color: #d92d20;
+}
+
+
+/*  RESOURCE TITLE  */
+
+.resource_link,
+.machineLearning {
+    display: block;
+
+    text-decoration: none;
+
+    color: #1d2939;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1.45;
+
+    transition: color 0.2s ease;
+}
+
+.resource_link:hover,
+.machineLearning:hover {
+    color: #3730a3;
+}
+
+
+/*  COURSE TAG  */
+
+.card > p {
+    margin-top: 7px;
+}
+
+.course {
+    display: inline-block;
+
+    padding: 4px 7px;
+
+    background: #f5f6f8;
+
+    color: #667085;
+
+    border-radius: 4px;
+
+    font-size: 11px;
+
+    font-weight: 500;
+}
+
+
+/*  USER INFORMATION  */
+
+.user_info {
+    margin-top: auto;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #eef0f3;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+.profile_pic {
+    width: 25px;
+    height: 25px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    background: #e4e7ec;
+}
+
+.user_info p {
+    margin: 0;
+}
+
+.name {
+    font-size: 11px;
+
+    font-weight: 500;
+
+    color: #475467;
+}
+
+
+/*  RESPONSIVE DESIGN  */
+
+/*  Smaller laptops  */
+
+@media (max-width: 1100px) {
+
+    .resource_box {
+        padding: 32px 30px 50px;
+    }
+
+    .resource_cards {
+        gap: 15px;
+    }
+
+    .card {
+        min-height: 165px;
+    }
+
+}
+
+
+/*  Tablet  */
+
+@media (max-width: 850px) {
+
+    .resource_cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .search-container {
+        width: 320px;
+    }
+
+    .head {
+        font-size: 25px;
+    }
+
+}
+
+
+/*  Mobile  */
+
+@media (max-width: 600px) {
+
+    #top-header {
+        height: 65px;
+
+        padding: 0 18px;
+    }
+
+    .search-container {
+        width: 230px;
+        height: 37px;
+    }
+
+    .search-input {
+        font-size: 12px;
+    }
+
+    .profile-name {
+        display: none;
+    }
+
+    .resource_box {
+        padding: 28px 18px 45px;
+    }
+
+    .head {
+        font-size: 23px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .resource_cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: 160px;
+    }
+
+}
+
+
+/*  Very small screens  */
+
+@media (max-width: 400px) {
+
+    .search-container {
+        width: 180px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+
+    .icon-btn {
+        width: 30px;
+        height: 30px;
+    }
+
+    .resource_box {
+        padding: 25px 14px 40px;
+    }
+
+}

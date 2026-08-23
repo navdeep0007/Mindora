@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    (function(){try{var s=localStorage.getItem('mindora_session_v1');if(!s){location.replace('1_landingPage.html');return;}var sess=JSON.parse(s);if(!sess||!sess.userId){location.replace('1_landingPage.html');}}catch(e){location.replace('1_landingPage.html');}})();
+    </script>
+    <title>Mindora - Projects</title>
+    <link rel="stylesheet" href="css/shared-layout.css">
+    <link rel="stylesheet" href="css/2_dashboard.css">
+    <link rel="stylesheet" href="css/7_project.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="sidebar-logo">
+                <h2>🎓 Mindora</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="2_dashboard.html" class="nav-item">🏠 Home</a></li>
+                    <li><a href="3_communities.html" class="nav-item">👥 Communities</a></li>
+                    <li><a href="4_chat.html" class="nav-item">💬 Chat</a></li>
+                    <li><a href="5_assistant.html" class="nav-item">🤖 Assistant</a></li>
+                    <li><a href="6_resources.html" class="nav-item">📁 Resources</a></li>
+                    <li><a href="7_project.html" class="nav-item active">🚀 Projects</a></li>
+                    <li><a href="8_profile.html" class="nav-item">👤 Profile</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" data-mindora-logout>🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="top-header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search courses, communities, notes..." class="search-input">
+                </div>
+
+                <div class="header-actions">
+                    <button class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+                    <button class="icon-btn" type="button" title="Notifications">🔔</button>
+
+                    <div class="user-profile">
+                        <img src="" alt="Profile Picture" class="profile-img" data-mindora-avatar>
+                        <span class="profile-name" data-mindora-name>User</span>
+                    </div>
+                </div>
+            </header>
+            <div class="project_box dashboard-content">
+                <div class="top">
+                    <div class="heading">
+                        <p><span class="header">Projects</span><br>
+                        <span class="description">Manage your academic group projects and track your milestone tasks.</span></p>
+                    </div>
+                    <button class="new_project_btn" type="button">+ New Project</button>
+                </div>
+                <div class="project_cards">
+                    <div class="card">
+                        <p><span class="header">AI Reesearch Assistant</span><br>
+                        <span class="description">Fine-tuning Liama-3 models on university course syllabus and notes</span></p>
+                        <button class="open_project" type="button">Open</button>
+                    </div>
+                    <div class="card">
+                        <p><span class="header">Compiler Design Milestone</span><br>
+                        <span class="description">Building an optimized AST parser for CS-401 custom school language</span></p>
+                        <button class="open_project" type="button">Open</button>
+                    </div>
+                    <div class="card">
+                        <p><span class="header">Distributed Database Sync</span><br>
+                        <span class="description">Configuring multi-raft consensus mechanism clusters on digital ocean.</span></p>
+                        <button class="open_project" type="button">Open</button>
+                    </div>
+                    <div class="card">
+                        <p><span class="header">Web-Duo Hackathon MVP</span><br>
+                        <span class="description">Developing hign-fidelity sttudy tool dashboards with integrated chat streams</span></p>
+                        <button class="open_project" type="button">Open</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

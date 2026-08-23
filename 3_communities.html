@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    (function(){try{var s=localStorage.getItem('mindora_session_v1');if(!s){location.replace('1_landingPage.html');return;}var sess=JSON.parse(s);if(!sess||!sess.userId){location.replace('1_landingPage.html');}}catch(e){location.replace('1_landingPage.html');}})();
+    </script>
+    <title>Mindora - Communities</title>
+    <link rel="stylesheet" href="css/shared-layout.css">
+    <link rel="stylesheet" href="css/2_dashboard.css">
+    <link rel="stylesheet" href="css/3_communities.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="sidebar-logo">
+                <h2>🎓 Mindora</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="2_dashboard.html" class="nav-item">🏠 Home</a></li>
+                    <li><a href="3_communities.html" class="nav-item active">👥 Communities</a></li>
+                    <li><a href="4_chat.html" class="nav-item">💬 Chat</a></li>
+                    <li><a href="5_assistant.html" class="nav-item">🤖 Assistant</a></li>
+                    <li><a href="6_resources.html" class="nav-item">📁 Resources</a></li>
+                    <li><a href="7_project.html" class="nav-item">🚀 Projects</a></li>
+                    <li><a href="8_profile.html" class="nav-item">👤 Profile</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" data-mindora-logout>🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="top-header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search courses, communities, notes..." class="search-input">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+                    <button class="icon-btn" type="button" title="Notifications">🔔</button>
+                    <div class="user-profile">
+                        <img src="" alt="Profile Picture" class="profile-img" data-mindora-avatar>
+                        <span class="profile-name" data-mindora-name>User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+                <div class="page-header">
+                    <div class="header-text">
+                        <h1>Communities</h1>
+                        <p>Join active study communities tailored to your courses and topics of interest.</p>
+                    </div>
+                    <div class="header-controls">
+                        <select class="category-select">
+                            <option>All Categories</option>
+                            <option>Computer Science</option>
+                            <option>Mathematics</option>
+                        </select>
+                        <button class="btn-primary">+ Create New</button>
+                    </div>
+                </div>
+
+                <div class="communities-grid">
+                    <div class="comm-card">
+                        <div class="comm-banner bg-purple"></div>
+                        <div class="comm-content">
+                            <h3>Computer Science</h3>
+                            <p>Algorithms, systems, and modern dev workflows</p>
+                            <div class="comm-footer">
+                                <span class="members">👥 1.2k members</span>
+                                <button class="btn-join">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comm-card">
+                        <div class="comm-banner bg-blue"></div>
+                        <div class="comm-content">
+                            <h3>Mathematics</h3>
+                            <p>Calculus, Linear Algebra, and proof strategies</p>
+                            <div class="comm-footer">
+                                <span class="members">👥 840 members</span>
+                                <button class="btn-join">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comm-card">
+                        <div class="comm-banner bg-green"></div>
+                        <div class="comm-content">
+                            <h3>Physics</h3>
+                            <p>Classical mechanics, relativity, and quantum space</p>
+                            <div class="comm-footer">
+                                <span class="members">👥 650 members</span>
+                                <button class="btn-join">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comm-card">
+                        <div class="comm-banner bg-orange"></div>
+                        <div class="comm-content">
+                            <h3>Literature</h3>
+                            <p>Critical essays, text analysis, and weekly discussion</p>
+                            <div class="comm-footer">
+                                <span class="members">👥 420 members</span>
+                                <button class="btn-join">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comm-card">
+                        <div class="comm-banner bg-pink"></div>
+                        <div class="comm-content">
+                            <h3>Engineering</h3>
+                            <p>CAD modeling, structural design, and mechanics</p>
+                            <div class="comm-footer">
+                                <span class="members">👥 1.1k members</span>
+                                <button class="btn-join">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comm-card">
+                        <div class="comm-banner bg-purple-light"></div>
+                        <div class="comm-content">
+                            <h3>UI/UX Design</h3>
+                            <p>Constraint systems, visual hierarchy, and feedback</p>
+                            <div class="comm-footer">
+                                <span class="members">👥 950 members</span>
+                                <button class="btn-join">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

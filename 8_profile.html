@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    (function(){try{var s=localStorage.getItem('mindora_session_v1');if(!s){location.replace('1_landingPage.html');return;}var sess=JSON.parse(s);if(!sess||!sess.userId){location.replace('1_landingPage.html');}}catch(e){location.replace('1_landingPage.html');}})();
+    </script>
+    <title>Mindora - Profile</title>
+    <link rel="stylesheet" href="css/shared-layout.css">
+    <link rel="stylesheet" href="css/2_dashboard.css">
+    <link rel="stylesheet" href="css/8_profile.css">
+    <link rel="stylesheet" href="css/auth-modal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="profile">
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="sidebar-logo">
+                <h2>🎓 Mindora</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="2_dashboard.html" class="nav-item">🏠 Home</a></li>
+                    <li><a href="3_communities.html" class="nav-item">👥 Communities</a></li>
+                    <li><a href="4_chat.html" class="nav-item">💬 Chat</a></li>
+                    <li><a href="5_assistant.html" class="nav-item">🤖 Assistant</a></li>
+                    <li><a href="6_resources.html" class="nav-item">📁 Resources</a></li>
+                    <li><a href="7_project.html" class="nav-item">🚀 Projects</a></li>
+                    <li><a href="8_profile.html" class="nav-item active">👤 Profile</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" data-mindora-logout>🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="top-header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search courses, communities, notes..." class="search-input">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+                    <button class="icon-btn" type="button" title="Notifications">🔔</button>
+                    <div class="user-profile">
+                        <img src="" alt="Profile Picture" class="profile-img" data-mindora-avatar>
+                        <span class="profile-name" data-mindora-name>User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+                <div class="profile-layout">
+                    <div class="profile-main">
+                        <div class="profile-header-card">
+                            <div class="profile-info-top">
+                                <div class="profile-identity">
+                                    <img src="" alt="Profile photo" class="profile-large-img" data-mindora-avatar>
+                                    <div class="profile-titles">
+                                        <h2 data-mindora-name>User</h2>
+                                        <h4 class="university-text">College of Engineering</h4>
+                                        <p class="profile-email" data-mindora-email>email@example.com</p>
+                                    </div>
+                                </div>
+                                <button class="btn-edit" type="button">Edit Profile</button>
+                            </div>
+                            
+                            <div class="profile-bio">
+                                <p>Focused on Operating Systems, Web Development, and Cloud Computing. Building tools to help CS majors visualize algorithms, handle DOM events, and distribute sync notes.</p>
+                            </div>
+                        </div>
+
+                        <div class="profile-tabs">
+                            <a href="3_communities.html" class="community_link">communities</a>
+                            <a href="6_resources.html" class="resources_link">Resources</a>
+                            <a href="7_project.html" class="project_link">Projects</a>
+                        </div>
+
+                        <div class="profile-communities-grid">
+                            <div class="compact-comm-card">
+                                <div class="icon-box cs-bg">CS</div>
+                                <div class="compact-comm-text">
+                                    <h4>Computer Science</h4>
+                                    <p>1.2k members</p>
+                                </div>
+                            </div>
+                            <div class="compact-comm-card">
+                                <div class="icon-box ma-bg">MA</div>
+                                <div class="compact-comm-text">
+                                    <h4>Mathematics</h4>
+                                    <p>840 members</p>
+                                </div>
+                            </div>
+                            <div class="compact-comm-card">
+                                <div class="icon-box ph-bg">PH</div>
+                                <div class="compact-comm-text">
+                                    <h4>Physics</h4>
+                                    <p>650 members</p>
+                                </div>
+                            </div>
+                            <div class="compact-comm-card">
+                                <div class="icon-box cd-bg">CD</div>
+                                <div class="compact-comm-text">
+                                    <h4>Compiler Design</h4>
+                                    <p>310 members</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-sidebar">
+                        <div class="stats-card">
+                            <h3>Academic Stats</h3>
+                            <div class="stat-item">
+                                <span class="stat-number color-purple">12</span>
+                                <span class="stat-label">Communities Joined</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number color-green">34</span>
+                                <span class="stat-label">Resources Shared</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number color-blue">5</span>
+                                <span class="stat-label">Projects Active</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number color-pink">8</span>
+                                <span class="stat-label">Achievements</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="profile-edit-modal" class="auth-modal profile-edit-modal" role="dialog" aria-modal="true" hidden>
+        <div class="auth-modal-backdrop" data-close-modal tabindex="-1" aria-hidden="true"></div>
+        <div class="auth-modal-card">
+            <button type="button" class="auth-modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+            <header class="auth-card-header">
+                <h2 class="auth-modal-title">Edit Profile</h2>
+                <p class="auth-modal-sub">Update your name, email, bio, or profile photo.</p>
+            </header>
+            <form id="form-profile-edit" novalidate>
+                <label class="auth-field">
+                    <span>Name</span>
+                    <input type="text" name="name" required />
+                </label>
+                <label class="auth-field">
+                    <span>Email</span>
+                    <input type="email" name="email" required />
+                </label>
+                <label class="auth-field">
+                    <span>University / School</span>
+                    <input type="text" name="university" placeholder="College of Engineering" />
+                </label>
+                <label class="auth-field">
+                    <span>Bio</span>
+                    <input type="text" name="bio" placeholder="Short bio about your studies" />
+                </label>
+                <label class="auth-field">
+                    <span>Profile picture</span>
+                    <input type="file" name="photo" accept="image/*" />
+                </label>
+                <p class="auth-msg" id="profile-edit-msg" role="alert"></p>
+                <button type="submit" class="btn-auth-submit">Save changes</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

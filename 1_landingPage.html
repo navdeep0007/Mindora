@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang = "eng">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="css/auth-modal.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+         <title>MINDORA</title>
+    </head>
+    <body>
+        <!--  Navigation bar  -->
+        <div class="nav_bar">
+            <!--  logo section  -->
+            <div class="logo">
+                🎓
+                <h4>Mindora</h4>
+            </div>
+            <!--  Nav links  -->
+            <div class="nav_btn">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <!--  login buttons  -->
+            <div class="register">
+                <!--  login button  -->
+                <a href="#" class="login_btn" data-open-auth="login">Login</a>
+                <!--  Sign up button  -->
+                <a href="#" class="sign_up" data-open-auth="signup">Sign Up</a>  
+            </div>
+        </div>
+        <!--  Hero Box (Intro)  -->
+        <div class="welcome_box" id="home">
+            <div class="content">
+                <!--  content  -->
+                <div class="intro_line">
+                    <p>COLLABORATIVE STUDENT PLATFORM</p>
+                </div>
+                <div class="header">
+                    <p class="std_smart">Study Smarter,<br> <span class="together">Together</span></p>
+                </div>
+                <div class="paragraph">
+                     <p class="discrpt">Join thousands of students collaborating, sharing reasources, and <br>learning together in one platform. Break down complex course loads <br>with peer support groups.</p>
+                </div>
+                <div class="buttons">
+                    <button class="join_btn" type="button" data-open-auth="signup">Join Now</button>
+                    <button class="explore_btn" type="button" data-open-auth="signup">Explore Communities</button>
+                </div>
+            </div>
+            <div class="wel_image">
+                <!--  bigger image  -->
+                <img src="images\Education-amico-animated.svg" style="width: 300px; height: auto;">
+            </div>
+        </div>
+        <!--  Features  -->
+        <div class="feature_box" id="features">
+            <div class="header">
+                <p><span class="bold_head">Everything You Need to Succeed</span><br>
+                    <span class="description">Explore build-in collaboration featurescrafted explicitly around modern university student workflows.</span></p>
+            </div>
+            <!--  Feature cards  -->
+            <div class="feature_cards">
+                <div class="card1">
+                    <img src="images/community.png" alt="" class="feature_img">
+                    <p><span class="head">Join Study Communities</span><br>
+                       <span class="description">Find dedicated peer groups tailored prefectly to your specific university majors and class schedules.</span></p>
+                </div>
+                <div class="card2">
+                    <img src="images/chat.png" alt="" class="feature_img">
+                    <p><span class="head">Student Chat</span><br>
+                       <span class="description">Instantly message study patners, share quick hints, and organize virtual review sesssions effortlessly</span></p>
+                </div>
+                <div class="card3">
+                    <img src="images/notes.png" alt="" class="feature_img">
+                    <p><span class="head">Share Notes</span><br>
+                       <span class="description">Exchange comprehensive lecture summaries, flashcards, and study guides with verified student contributors.</span></p>
+                </div>
+                <div class="card4">
+                    <img src="images/robot.png" alt="" class="feature_img">
+                    <p><span class="head">Ask Questions</span><br>
+                       <span class="description">Clean up difficult concepts or confusing homework prompts in dedicated peer-moderated Q&A assistant</span></p>
+                </div>
+                <div class="card5">
+                    <img src="images/project.png" alt="" class="feature_img">
+                    <p><span class="head">Collaborate on Projects</span><br>
+                       <span class="description">Coordinate final deliverable and researche papers seamlessly with nested workspace task trackers.</span></p>
+                </div>
+                <div class="card6">
+                    <img src="images/library.png" alt="" class="feature_img">
+                    <p><span class="head">Resource Library</span><br>
+                       <span class="description">Store and organize structural files, templates, and exam practice sheets inside shared cloud folders.</span></p>
+                </div>
+            </div>
+        </div>
+        <!--  About  -->
+        <div class="working" id="about">
+            <div class="header">
+                <p><span class="head">How Mindora Works</span><br>
+                <span class="description">Get up and running with your class partners in less than five minutes.</span></p>
+            </div>
+            <div class="work_cards">
+                <div class="card1">
+                    <img src="images/sign-up.png" alt="" class="feature_img">
+                    <p><span class="head">Sign Up</span><br>
+                       <span class="description">Create your profile using your university email to verify your institution and unlock your local hub.</span></p>
+                </div>
+                <div class="card2">
+                    <img src="images/community.png" alt="" class="feature_img">
+                    <p><span class="head">Join a Community</span><br>
+                       <span class="description">Browse and join designated active channels for your course codes, homework review, or study styles.</span></p>
+                </div>
+                <div class="card3">
+                    <img src="images/study-together.png" alt="" class="feature_img">
+                    <p><span class="head">Learn Together</span><br>
+                       <span class="description">Ask challenging questions, praticipate in video sessions, review shared files, and lock in high grades.</span></p>
+                </div>
+            </div>
+        </div>
+        <!--  feedbaack  -->
+        <div class="feedback">
+            <div class="header">
+                <p><span class="head">Loved by Outstanding Students</span><br>
+                    <span class="description">Discover how students across major global universities are upgrading their daily study schedules.</span>
+                </p>
+            </div>
+            <div class="review_box">
+                <div class="card1">
+                    <p><span class="review">Mindora changed how i prepared for organic chemistry. Our study channel posted previous exam guides that helped me pull off an A on my finals!!!</span><br></p>
+                    <p class="User_detail">
+                        <img src="images/user_1.webp" alt="" class="user_img">
+                        <span class="user_name">Marcus Sterling</span>
+                    </p>
+                </div>
+                <div class="card2">
+                    <p><span class="review">I moved to a new city for university and knew nobody. Mindora helped me fining my care study group first week. We study and hang out almost daily now.</span><br></p>
+                    <p class="User_detail">
+                        <img src="images/user-3.webp" alt="" class="user_img">
+                        <span class="user_name">Chloe Nakamura</span>
+                    </p>
+                </div>
+                <div class="card3">
+                    <p><span class="review">Managing major deliverables became simple once we started tracking colllaboratiove essays in Mindora. No more Missing deadlines or lost documents.</span><br></p>
+                    <p class="User_detail">
+                        <img src="images/user-2.webp" alt="" class="user_img">
+                        <span class="user_name">Julian Alvarez</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!--  Contact  -->
+        <div class="contact_box" id="contact">
+            <!--  Brand / Description  -->
+            <div class="contact_brand">
+            <div class="brand_name">
+                <span class="brand_icon">🎓</span>
+                <span>Mindora</span>
+            </div>
+                   <p>
+                Elevating university peer study through high-<br>
+                quality resource hubs, nested workspaces, and<br>
+                dedicated course groups.
+                </p>
+            </div>
+
+            <!--  Product Links  -->
+            <div class="contact_links">
+                <div class="link_column">
+                    <h4>PRODUCT</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Communities</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Integrations</a>
+                </div>
+
+                <!--  Company Links  -->
+                <div class="link_column">
+                    <h4>COMPANY</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Our Mission</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Partnerships</a>
+                </div>
+
+                <!--  Support Links  -->
+                <div class="link_column">
+                    <h4>SUPPORT</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Community Rules</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Contact</a>
+                </div>
+           </div>
+
+            <!--  Bottom Section  -->
+            <div class="contact_bottom">
+
+                <p class="copyright">
+                    © 2026 Mindora Inc. All rights reserved.
+                </p>
+
+                <div class="social_links">
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Instagram">◎</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-auth" class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+            <div class="auth-modal-backdrop" data-close-modal tabindex="-1" aria-hidden="true"></div>
+            <div class="auth-modal-card auth-card">
+                <button type="button" class="auth-modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+
+                <header class="auth-card-header">
+                    <div class="auth-card-logo" aria-hidden="true">
+                        <span class="logo-emoji">🎓</span>
+                    </div>
+                    <h2 id="auth-title" class="auth-modal-title">Sign in</h2>
+                    <p class="auth-modal-sub" id="auth-subtitle">Enter your email and password</p>
+                </header>
+
+                <div class="auth-panels">
+                    <div id="panel-login" class="auth-panel is-active" role="tabpanel">
+                        <form id="form-login" class="auth-form" novalidate>
+                            <label class="auth-field">
+                                <span>Email</span>
+                                <input type="email" name="email" required autocomplete="email" placeholder="you@university.edu" />
+                            </label>
+                            <label class="auth-field">
+                                <span>Password</span>
+                                <input type="password" name="password" required autocomplete="current-password" minlength="8" placeholder="Min. 8 characters" />
+                            </label>
+                            <p class="auth-msg" id="login-msg" role="alert"></p>
+                            <button type="submit" class="btn-auth-submit">Sign in</button>
+                            <p class="auth-footer-link">
+                                Don&apos;t have an account?
+                                <button type="button" class="link-like" id="link-show-signup">Create new account</button>
+                            </p>
+                        </form>
+                    </div>
+
+                    <div id="panel-signup" class="auth-panel" role="tabpanel" hidden>
+                        <form id="form-signup" class="auth-form" novalidate>
+                            <label class="auth-field">
+                                <span>Name</span>
+                                <input type="text" name="name" required autocomplete="name" placeholder="Your full name" />
+                            </label>
+                            <label class="auth-field">
+                                <span>Email</span>
+                                <input type="email" name="email" required autocomplete="email" placeholder="you@university.edu" />
+                            </label>
+                            <label class="auth-field">
+                                <span>Password</span>
+                                <input type="password" name="password" required autocomplete="new-password" minlength="8" placeholder="Min. 8 characters" />
+                            </label>
+                            <label class="auth-field">
+                                <span>Confirm password</span>
+                                <input type="password" name="confirm" required autocomplete="new-password" minlength="8" placeholder="Repeat password" />
+                            </label>
+                            <label class="auth-field">
+                                <span>Profile picture (optional)</span>
+                                <input type="file" name="photo" accept="image/*" />
+                            </label>
+                            <p class="auth-msg" id="signup-msg" role="alert"></p>
+                            <button type="submit" class="btn-auth-submit">Create account</button>
+                            <p class="auth-footer-link">
+                                Already have an account?
+                                <button type="button" class="link-like" id="link-show-login">Sign in</button>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/auth.js"></script>
+        <script>
+            if (window.MindoraAuth) MindoraAuth.initLandingAuth();
+        </script>
+    </body>
+</html>

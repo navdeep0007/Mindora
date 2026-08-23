@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    (function(){try{var s=localStorage.getItem('mindora_session_v1');if(!s){location.replace('1_landingPage.html');return;}var sess=JSON.parse(s);if(!sess||!sess.userId){location.replace('1_landingPage.html');}}catch(e){location.replace('1_landingPage.html');}})();
+    </script>
+    <title>Mindora - Chat</title>
+    <link rel="stylesheet" href="css/shared-layout.css">
+    <link rel="stylesheet" href="css/2_dashboard.css">
+    <link rel="stylesheet" href="css/4_chat.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="sidebar-logo">
+                <h2>🎓 Mindora</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                   <li><a href="2_dashboard.html" class="nav-item">🏠 Home</a></li>
+                    <li><a href="3_communities.html" class="nav-item">👥 Communities</a></li>
+                    <li><a href="4_chat.html" class="nav-item active">💬 Chat</a></li>
+                    <li><a href="5_assistant.html" class="nav-item">🤖 Assistant</a></li>
+                    <li><a href="6_resources.html" class="nav-item">📁 Resources</a></li>
+                    <li><a href="7_project.html" class="nav-item">🚀 Projects</a></li>
+                    <li><a href="8_profile.html" class="nav-item">👤 Profile</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" data-mindora-logout>🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="top-header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search courses, communities, notes..." class="search-input">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+                    <button class="icon-btn" type="button" title="Notifications">🔔</button>
+                    <div class="user-profile">
+                        <img src="" alt="Profile Picture" class="profile-img" data-mindora-avatar>
+                        <span class="profile-name" data-mindora-name>User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="chat-container">
+                <div class="chat-sidebar">
+                    <div class="chat-sidebar-header">
+                        <h2>Messages</h2>
+                        <button class="icon-btn" type="button">➕</button>
+                    </div>
+                    <div class="chat-search">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="Search conversations...">
+                    </div>
+                    
+                    <div class="chat-list">
+                        <div class="chat-item active">
+                            <img src="" alt="Emma" class="chat-avatar">
+                            <div class="chat-item-text">
+                                <div class="chat-item-top">
+                                    <h4>Emma Watson</h4>
+                                    <span class="chat-time">2m ago</span>
+                                </div>
+                                <p>The NP-completeness p...</p>
+                            </div>
+                        </div>
+                        <div class="chat-item">
+                            <img src="" alt="Liam" class="chat-avatar">
+                            <div class="chat-item-text">
+                                <div class="chat-item-top">
+                                    <h4>Professor Liam</h4>
+                                    <span class="chat-time">1h ago</span>
+                                </div>
+                                <p>Please submit your proj...</p>
+                            </div>
+                            <span class="unread-dot"></span>
+                        </div>
+                        <div class="chat-item">
+                            <img src="" alt="David" class="chat-avatar">
+                            <div class="chat-item-text">
+                                <div class="chat-item-top">
+                                    <h4>David Kim</h4>
+                                    <span class="chat-time">3h ago</span>
+                                </div>
+                                <p>Are we still meeting at t...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-main">
+                    <div class="chat-main-header">
+                        <div class="chat-user-info">
+                            <img src="" alt="Emma" class="chat-avatar">
+                            <div>
+                                <h4>Emma Watson</h4>
+                                <span class="status-text text-green">Active Now</span>
+                            </div>
+                        </div>
+                        <div class="chat-actions">
+                            <button class="icon-btn" type="button">📞</button>
+                            <button class="icon-btn" type="button">📹</button>
+                            <button class="icon-btn" type="button">ℹ️</button>
+                        </div>
+                    </div>
+
+                    <div class="chat-history">
+                        <div class="message received">
+                            <p>Hey <span data-mindora-first-name>there</span>! Did you manage to look over the graph theory problem set from yesterday's CS session?</p>
+                            <span class="msg-time">10:32 AM</span>
+                        </div>
+                        <div class="message sent">
+                            <p>Hey Emma! Yes, I did. I was stuck on the NP-Completeness proof for graph coloring for a while, but I think I have it now.</p>
+                            <span class="msg-time">10:34 AM</span>
+                        </div>
+                        <div class="message received">
+                            <p>Oh awesome! Could you share how you formulated the reduction? I kept getting confused with the 3-SAT mapping.</p>
+                            <span class="msg-time">10:35 AM</span>
+                        </div>
+                        <div class="message sent">
+                            <p>Sure! You map each literal in 3-SAT to a vertex, and create a triangle for each clause. Then you connect contradictory literals with an edge.</p>
+                            <span class="msg-time">10:38 AM</span>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-area">
+                        <button class="icon-btn" type="button">📎</button>
+                        <input type="text" placeholder="Type a message..." class="chat-input">
+                        <button class="icon-btn" type="button">😀</button>
+                        <button class="btn-send" type="button">➤</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

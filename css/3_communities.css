@@ -1,0 +1,130 @@
+/*  Communities Page Header  */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header-text h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.header-text p {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+.header-controls {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+/*  Styling the standard HTML dropdown to look modern  */
+.category-select {
+    padding: 10px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text-primary);
+    cursor: pointer;
+    outline: none;
+}
+
+/*  The + Create New Button  */
+.btn-primary {
+    background-color: #3b28cc; /*  Dark purple from screenshot  */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/*  Communities Grid & Cards  */
+
+.communities-grid {
+    display: grid;
+    /*  This creates exactly 3 equal-width columns  */
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+}
+
+.comm-card {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    /*  overflow: hidden is critical here so the colored banner doesn't spill out of the rounded corners  */
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column;
+}
+
+/*  The colored top block  */
+.comm-banner {
+    height: 80px;
+    width: 100%;
+}
+
+/*  Banner Colors  */
+.bg-purple { background-color: #635bff; }
+.bg-blue { background-color: #60a5fa; }
+.bg-green { background-color: #10b981; }
+.bg-orange { background-color: #f59e0b; }
+.bg-pink { background-color: #ec4899; }
+.bg-purple-light { background-color: #8b5cf6; }
+
+.comm-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.comm-content h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.comm-content p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 24px;
+    /*  This ensures the footer gets pushed to the bottom if text length varies  */
+    flex-grow: 1; 
+}
+
+.comm-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.members {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.btn-join {
+    background-color: #3730a3;
+    color: white;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}

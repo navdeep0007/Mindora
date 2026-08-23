@@ -1,0 +1,197 @@
+/*  Profile Page Layout  */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+/*  Left Column: Profile Card  */
+
+.profile-header-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 24px;
+}
+
+.profile-info-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.profile-identity {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-large-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #d1d5db;
+}
+
+.profile-titles h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: var(--text-primary);
+}
+
+.university-text {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--primary-accent);
+    margin-bottom: 4px;
+}
+
+.profile-titles p {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.btn-edit {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.profile-bio p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
+
+/*  Profile Tabs  */
+
+.profile-tabs {
+    display: flex;
+    gap: 24px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 24px;
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    cursor: pointer;
+    font-family: inherit;
+    /*  We use border-bottom here but keep it transparent until active/hovered  */
+    border-bottom: 2px solid transparent; 
+}
+
+.tab.active {
+    color: var(--primary-accent);
+    border-bottom: 2px solid var(--primary-accent);
+}
+
+.tab:hover:not(.active) {
+    color: var(--text-primary);
+}
+
+/*  Compact Community Grid  */
+
+.profile-communities-grid {
+    display: grid;
+    /*  2 columns of equal width for the inner cards  */
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.compact-comm-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.compact-comm-text h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.compact-comm-text p {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+/*  Quick colors for the icon boxes  */
+.icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.cs-bg { background-color: var(--primary-accent); color: white; }
+.ma-bg { background-color: #3b82f6; color: white; }
+.ph-bg { background-color: #10b981; color: white; }
+.cd-bg { background-color: #f59e0b; color: white; } /*  Compiler Design Orange  */
+
+/*  Right Column: Academic Stats  */
+
+.stats-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.stats-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: var(--text-primary);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+/*  Removes the bottom margin from the last item so the card padding is even  */
+.stat-item:last-child {
+    margin-bottom: 0;
+}
+
+.stat-number {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+/*  Specific colors for the big numbers  */
+.color-purple { color: var(--primary-accent); }
+.color-green { color: #10b981; }
+.color-blue { color: #3b82f6; }
+.color-pink { color: #ec4899; }

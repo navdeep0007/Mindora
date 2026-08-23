@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    (function(){try{var s=localStorage.getItem('mindora_session_v1');if(!s){location.replace('1_landingPage.html');return;}var sess=JSON.parse(s);if(!sess||!sess.userId){location.replace('1_landingPage.html');}}catch(e){location.replace('1_landingPage.html');}})();
+    </script>
+    <title>Mindora Resources</title>
+    <link rel="stylesheet" href="css/shared-layout.css">
+    <link rel="stylesheet" href="css/2_dashboard.css">
+    <link rel="stylesheet" href="css/6_resources.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="sidebar-logo">
+                <h2>🎓 Mindora</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="2_dashboard.html" class="nav-item">🏠 Home</a></li>
+                    <li><a href="3_communities.html" class="nav-item">👥 Communities</a></li>
+                    <li><a href="4_chat.html" class="nav-item">💬 Chat</a></li>
+                    <li><a href="5_assistant.html" class="nav-item">🤖 Assistant</a></li>
+                    <li><a href="6_resources.html" class="nav-item active">📁 Resources</a></li>
+                    <li><a href="7_project.html" class="nav-item">🚀 Projects</a></li>
+                    <li><a href="8_profile.html" class="nav-item">👤 Profile</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" data-mindora-logout>🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="top-header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documents, sheets, question banks..." class="search-input">
+                </div>
+
+                <div class="header-actions">
+                    <button class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+                    <button class="icon-btn" type="button" title="Notifications">🔔</button>
+
+                    <div class="user-profile">
+                        <img src="" alt="Profile Picture" class="profile-img" data-mindora-avatar>
+                        <span class="profile-name" data-mindora-name>User</span>
+                    </div>
+                </div>
+            </header>
+            <div class="resource_box dashboard-content">
+                <div class="heading">
+                    <p><span class="head">Study Resources</span><br>
+                    <span class="description">Access and download shared peer notes and study files.</span></p>
+                </div>
+                <div class="resource_cards">
+                    <div class="card">
+                        <a href="resource_folder/Machine_Learning_Cheat_Sheet.pdf" class="resource_link" target="_blank">Machine Learning Cheat Sheet</a>
+                        <p><span class="course">Computer Science</span></p>
+                        <div class="user_info">
+                            <img src="images/user-5.webp" class="profile_pic">
+                            <p><span class="name">Alex Ravera</span></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <a href="resource_folder/Real_Analysis_Proof_Guides.docx" class="resource_link" target="_blank">Real Analysis Proof Guide</a>
+                        <p><span class="course">Mathematics</span></p>
+                        <div class="user_info">
+                            <img src="images/user-4.webp" class="profile_pic">
+                            <p><span class="name">Silvera Mike</span></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <a href="resource_folder/Quantum_Mechanics_Review_slides.pptx" class="resource_link" target="_blank">Quantom Mechanics Reviews</a>
+                        <p><span class="course">Physics</span></p>
+                        <div class="user_info">
+                            <img src="images/user-7.webp" class="profile_pic">
+                            <p><span class="name">Daniel Luke</span></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <a href="resource_folder/Data_Structures_Code_Templates.zip" class="resource_link" target="_blank">Data Structures Code Templetes</a>
+                        <p><span class="course">Computer Science</span></p>
+                        <div class="user_info">
+                            <img src="images/user-9.webp" class="profile_pic">
+                            <p><span class="name">John Doe</span></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <a href="resource_folder/Organic_Chemistry_Lab_Formulas.pdf" class="resource_link" target="_blank">Organic Chemistry Lab Formulas</a>
+                        <p><span class="course">Chemistry</span></p>
+                        <div class="user_info">
+                            <img src="images/user-6.webp" class="profile_pic">
+                            <p><span class="name">Sophia Garcia</span></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <a href="resource_folder/Electromagnetism_Equation_Bank.pdf" class="machineLearning" target="_blank">Elecromagnetism Equation Bank</a>
+                        <p><span class="course">Physics</span></p>
+                        <div class="user_info">
+                            <img src="../images/user-8.webp" class="profile_pic">
+                            <p><span class="name">Emma Wilston</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

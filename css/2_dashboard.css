@@ -1,0 +1,283 @@
+:root {
+  --tag-cs: #eef2ff;
+  --tag-cs-text: #4f46e5;
+  --tag-ma: #eff6ff;
+  --tag-ma-text: #2563eb;
+  --tag-ph: #ecfdf5;
+  --tag-ph-text: #059669;
+}
+
+/*  Dashboard Main Content  */
+
+.welcome-banner {
+    margin-bottom: 30px;
+}
+
+.welcome-banner h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.welcome-banner p {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+.dashboard-grid {
+    display: grid;
+    /*  This creates two columns. The first is 2 units wide, the second is 1 unit wide.  */
+    grid-template-columns: 2fr 1fr; 
+    gap: 24px;
+}
+/*  Widget General Styles  */
+
+.section-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.cards-row {
+    display: flex;
+    gap: 16px;
+    /*  This ensures cards don't shrink too much and stay nicely proportioned  */
+    flex-wrap: wrap; 
+}
+
+/*  Community Cards  */
+
+.community-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1; /*  Makes all cards in the row equally wide  */
+    min-width: 180px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease;
+}
+
+.community-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.cs-bg { background-color: var(--primary-accent); color: white; }
+.ma-bg { background-color: #3b82f6; color: white; }
+.ph-bg { background-color: #10b981; color: white; }
+
+.card-text h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    /*  This automatically adds '...' if the title is too long  */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100px; 
+}
+
+.card-text p {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.arrow-icon {
+    margin-left: auto; /*  Pushes the arrow all the way to the right side  */
+    color: var(--text-secondary);
+    font-size: 18px;
+}
+
+.note-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 200px;
+}
+
+.note-header, .note-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tag {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.cs-tag { background-color: var(--tag-cs); color: var(--tag-cs-text); }
+.ma-tag { background-color: var(--tag-ma); color: var(--tag-ma-text); }
+.ph-tag { background-color: var(--tag-ph); color: var(--tag-ph-text); }
+
+.note-card h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 16px 0;
+    line-height: 1.4;
+}
+
+.date {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.icon {
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+/*  List Cards (Right Column)  */
+
+.list-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    /*  We use padding 0 so the inner border-bottom lines touch the edges  */
+    padding: 0; 
+}
+
+.list-item, .task-item {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    gap: 16px;
+}
+
+.border-bottom {
+    border-bottom: 1px solid var(--border-color);
+}
+
+/*  Trending Questions Styles  */
+
+.vote-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--primary-accent); /*  Makes the vote count purple  */
+    font-weight: 600;
+}
+
+.arrow-up {
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.vote-count {
+    font-size: 14px;
+}
+
+.item-text h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--text-primary);
+    line-height: 1.4;
+}
+
+.item-text p, .task-text p {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+/*  Upcoming Tasks Styles  */
+
+.task-checkbox {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--primary-accent); /*  Changes checkbox checkmark color  */
+}
+
+.task-text {
+    flex-grow: 1; /*  This pushes the status dot all the way to the right side  */
+}
+
+.task-text h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    color: var(--text-primary);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.dot-red { background-color: #ef4444; }
+.dot-green { background-color: #10b981; }
+.dot-blue { background-color: #3b82f6; }
+
+/*  */
+/*  Responsive Design (Media Queries)  */
+/*  */
+
+/*  Tablet View (1024px and below)  */
+@media (max-width: 1024px) {
+    
+    /*  Change the grid from 2 columns to 1 column  */
+    .dashboard-grid {
+        grid-template-columns: 1fr; 
+    }
+    
+    /*  Shrink the header search bar so it doesn't overlap icons  */
+    .search-container {
+        width: 250px;
+    }
+}
+
+/*  Mobile View (768px and below)  */
+@media (max-width: 768px) {
+    
+    /*  1. Hide the fixed sidebar entirely on mobile  */
+    #sidebar {
+        display: none; 
+    }
+
+    /*  2. Adjust header padding so it fits the screen  */
+    #top-header {
+        padding: 15px 20px;
+    }
+
+    /*  Hide the search bar entirely on very small screens to save space  */
+    .search-container {
+        display: none;
+    }
+
+    /*  3. Adjust main content padding  */
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    /*  4. Make welcome banner text slightly smaller  */
+    .welcome-banner h1 {
+        font-size: 24px;
+    }
+
+    /*  5. Force community cards to wrap nicely on tiny screens  */
+    .community-card {
+        min-width: 100%; /*  Forces each card to take a full row on mobile  */
+    }
+}

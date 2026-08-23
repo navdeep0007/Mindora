@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    (function(){try{var s=localStorage.getItem('mindora_session_v1');if(!s){location.replace('1_landingPage.html');return;}var sess=JSON.parse(s);if(!sess||!sess.userId){location.replace('1_landingPage.html');}}catch(e){location.replace('1_landingPage.html');}})();
+    </script>
+    <title>Mindora - Assistant</title>
+    <link rel="stylesheet" href="css/shared-layout.css">
+    <link rel="stylesheet" href="css/2_dashboard.css">
+    <link rel="stylesheet" href="css/5_assistant.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="sidebar-logo">
+                <h2>🎓 Mindora</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="2_dashboard.html" class="nav-item">🏠 Home</a></li>
+                    <li><a href="3_communities.html" class="nav-item">👥 Communities</a></li>
+                    <li><a href="4_chat.html" class="nav-item">💬 Chat</a></li>
+                    <li><a href="5_assistant.html" class="nav-item active">🤖 Assistant</a></li>
+                    <li><a href="6_resources.html" class="nav-item">📁 Resources</a></li>
+                    <li><a href="7_project.html" class="nav-item">🚀 Projects</a></li>
+                    <li><a href="8_profile.html" class="nav-item">👤 Profile</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" data-mindora-logout>🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="top-header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search courses, communities, notes..." class="search-input">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+                    <button class="icon-btn" type="button" title="Notifications">🔔</button>
+                    <div class="user-profile">
+                        <img src="" alt="Profile Picture" class="profile-img" data-mindora-avatar>
+                        <span class="profile-name" data-mindora-name>User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="assistant-page dashboard-content">
+                <div class="bg-animated" aria-hidden="true"></div>
+
+                <div class="app-shell">
+                    <aside class="sidebar" id="chatSidebar">
+                        <button
+                            id="sidebarLogoToggle"
+                            class="sidebar-logo-toggle"
+                            type="button"
+                            aria-label="Expand sidebar"
+                            aria-expanded="false"
+                            aria-controls="chatSidebar"
+                        >
+                            <span class="logo-emoji" aria-hidden="true">☰</span>
+                        </button>
+                        <div class="sidebar-body">
+                            <div class="sidebar-actions" aria-label="Chat actions">
+                                <button id="newChatBtn" class="side-btn primary" type="button">
+                                    <span class="side-ic" aria-hidden="true">+</span>
+                                    New Chat
+                                </button>
+                                <button id="searchBtn" class="side-btn" type="button">
+                                    <span class="side-ic" aria-hidden="true">⌕</span>
+                                    Search
+                                </button>
+                                <button id="historyBtn" class="side-btn" type="button">
+                                    <span class="side-ic" aria-hidden="true">🕘</span>
+                                    History
+                                </button>
+                            </div>
+
+                            <div id="searchPanel" class="side-panel hidden" aria-label="Search chats">
+                                <label class="side-label" for="searchInput">Search in this chat</label>
+                                <input id="searchInput" class="side-input" type="text" placeholder="Search messages…" autocomplete="off" />
+                                <p class="side-help" id="searchMeta">Type to highlight matches.</p>
+                            </div>
+
+                            <div id="historyPanel" class="side-panel hidden" aria-label="Chat history">
+                                <p class="side-label">Recent chats</p>
+                                <div id="historyList" class="history-list"></div>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <section class="chat-stage">
+                        <header class="chat-header">
+                            <button id="menuBtn" class="menu-btn" type="button" aria-label="Toggle sidebar">☰</button>
+                            <h2>Mindora Assistant</h2>
+                            <span class="status">Online</span>
+                        </header>
+
+                        <section id="chatHistory" class="chat-history" aria-live="polite"></section>
+
+                        <div id="typingIndicator" class="typing-wrap hidden" aria-hidden="true">
+                            <div class="typing-bubble">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+
+                        <form id="chatForm" class="chat-input-wrap">
+                            <div id="attachPreview" class="attach-preview hidden" aria-live="polite"></div>
+                            <input id="fileInput" type="file" class="file-input" multiple />
+                            <input id="imageInput" type="file" class="file-input" multiple accept="image/*" />
+                            <button id="attachBtn" class="attach-btn" type="button" aria-label="Attach files">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M21 11.5V15a6 6 0 0 1-12 0V7a4 4 0 0 1 8 0v8a2 2 0 0 1-4 0V8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <button id="attachImgBtn" class="attach-btn attach-btn--img" type="button" aria-label="Attach images">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                                    <path d="M8 11.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z" fill="currentColor" />
+                                    <path d="M21 16l-5.2-5.2a1 1 0 0 0-1.4 0L6 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <div class="chat-input-field" id="chatInputField">
+                                <div class="chat-input-recording" id="chatInputRecording" hidden aria-hidden="true">
+                                    <svg class="recording-wave" viewBox="0 0 64 24" fill="none" aria-hidden="true">
+                                        <rect class="recording-bar" x="4" y="8" width="5" height="8" rx="2.5" fill="currentColor" />
+                                        <rect class="recording-bar" x="14" y="4" width="5" height="16" rx="2.5" fill="currentColor" />
+                                        <rect class="recording-bar" x="24" y="6" width="5" height="12" rx="2.5" fill="currentColor" />
+                                        <rect class="recording-bar" x="34" y="2" width="5" height="20" rx="2.5" fill="currentColor" />
+                                        <rect class="recording-bar" x="44" y="5" width="5" height="14" rx="2.5" fill="currentColor" />
+                                        <rect class="recording-bar" x="54" y="7" width="5" height="10" rx="2.5" fill="currentColor" />
+                                    </svg>
+                                    <span class="recording-label">Listening…</span>
+                                </div>
+                                <input id="chatInput" type="text" autocomplete="off" placeholder="Ask anything…" aria-label="Type your message" />
+                            </div>
+                            <button id="voiceBtn" class="voice-btn" type="button" aria-label="Start voice input" aria-pressed="false">
+                                <svg class="voice-btn-icon voice-btn-icon--mic" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                                    <path d="M19 11v1a7 7 0 0 1-14 0v-1" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                    <path d="M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                    <path d="M8 21h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                                <svg class="voice-btn-icon voice-btn-icon--pause" viewBox="0 0 24 24" fill="none" aria-hidden="true" hidden>
+                                    <rect x="6" y="6" width="5" height="12" rx="1" fill="currentColor" />
+                                    <rect x="13" y="6" width="5" height="12" rx="1" fill="currentColor" />
+                                </svg>
+                            </button>
+                            <button class="send-btn" type="submit" aria-label="Send message">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M21 3L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M21 3L14 21L10 14L3 10L21 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </form>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/5_assistant.js"></script>
+</body>
+</html>

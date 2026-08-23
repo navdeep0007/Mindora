@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    (function(){try{var s=localStorage.getItem('mindora_session_v1');if(!s){location.replace('1_landingPage.html');return;}var sess=JSON.parse(s);if(!sess||!sess.userId){location.replace('1_landingPage.html');}}catch(e){location.replace('1_landingPage.html');}})();
+    </script>
+    <title>Mindora Dashboard</title>
+    <link rel="stylesheet" href="css/shared-layout.css">
+    <link rel="stylesheet" href="css/2_dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="sidebar-logo">
+                <h2>🎓 Mindora</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="2_dashboard.html" class="nav-item active">🏠 Home</a></li>
+                    <li><a href="3_communities.html" class="nav-item">👥 Communities</a></li>
+                    <li><a href="4_chat.html" class="nav-item">💬 Chat</a></li>
+                    <li><a href="5_assistant.html" class="nav-item">🤖 Assistant</a></li>
+                    <li><a href="6_resources.html" class="nav-item">📁 Resources</a></li>
+                    <li><a href="7_project.html" class="nav-item">🚀 Projects</a></li>
+                    <li><a href="8_profile.html" class="nav-item">👤 Profile</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item" data-mindora-logout>🚪 Logout</a>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="top-header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search courses, communities, notes..." class="search-input">
+                </div>
+
+                <div class="header-actions">
+                    <button class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+                    <button class="icon-btn" type="button" title="Notifications">🔔</button>
+
+                    <div class="user-profile">
+                        <img src="" alt="Profile Picture" class="profile-img" data-mindora-avatar>
+                        <span class="profile-name" data-mindora-name>User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-content">           
+                <div class="welcome-banner">
+                    <h1 data-mindora-welcome>Welcome back!</h1>
+                    <p>Here is what's happening across your study groups today</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-grid">
+                        <!--  1. Recent Communities Widget  -->
+                        <div class="widget-section">
+                            <h3 class="section-title">Recent Communities</h3>
+                            <div class="cards-row">
+                                <div class="community-card">
+                                    <div class="icon-box cs-bg">CS</div>
+                                    <div class="card-text">
+                                        <h4>Computer Science</h4>
+                                        <p>1.2k members</p>
+                                    </div>
+                                    <span class="arrow-icon">›</span>
+                                </div>
+                                <div class="community-card">
+                                    <div class="icon-box ma-bg">MA</div>
+                                    <div class="card-text">
+                                        <h4>Mathematics</h4>
+                                        <p>840 members</p>
+                                    </div>
+                                    <span class="arrow-icon">›</span>
+                                </div>
+                                <div class="community-card">
+                                    <div class="icon-box ph-bg">CC</div>
+                                    <div class="card-text">
+                                        <h4>Cloud Computing</h4>
+                                        <p>650 members</p>
+                                    </div>
+                                    <span class="arrow-icon">›</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--  NEW 2. Trending Questions  -->
+                        <div class="widget-section">
+                            <h3 class="section-title">Trending Questions</h3>
+                            <div class="list-card">
+                                <div class="list-item border-bottom">
+                                    <div class="vote-box">
+                                        <span class="arrow-up">↑</span>
+                                        <span class="vote-count">42</span>
+                                    </div>
+                                    <div class="item-text">
+                                        <h4>How to resolve Banker's Algorithm safe sequence?</h4>
+                                        <p>Operating Systems</p>
+                                    </div>
+                                </div>
+                                <div class="list-item border-bottom">
+                                    <div class="vote-box">
+                                        <span class="arrow-up">↑</span>
+                                        <span class="vote-count">28</span>
+                                    </div>
+                                    <div class="item-text">
+                                        <h4>What is event delegation in JavaScript?</h4>
+                                        <p>Web Development</p>
+                                    </div>
+                                </div>
+                                <div class="list-item">
+                                    <div class="vote-box">
+                                        <span class="arrow-up">↑</span>
+                                        <span class="vote-count">19</span>
+                                    </div>
+                                    <div class="item-text">
+                                        <h4>Difference between Azure Availability Zones and Regions?</h4>
+                                        <p>Cloud Computing</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>   
+
+                        <!--  3. Latest Notes Widget  -->
+                        <div class="widget-section">
+                            <h3 class="section-title">Latest Notes</h3>
+                            <div class="cards-row">
+                                <div class="note-card">
+                                    <div class="note-header">
+                                        <span class="tag cs-tag">Computer Science</span>
+                                        <span class="icon">🔖</span>
+                                    </div>
+                                    <h4>Operating Systems Lab Plan & Deadlock Handling</h4>
+                                    <div class="note-footer">
+                                        <span class="date">Aug 20, 2026</span>
+                                        <span class="icon">📥</span>
+                                    </div>
+                                </div>
+                                <div class="note-card">
+                                    <div class="note-header">
+                                        <span class="tag ma-tag">Web Dev</span>
+                                        <span class="icon">🔖</span>
+                                    </div>
+                                    <h4>DOM Events & JavaScript Bubble Logging</h4>
+                                    <div class="note-footer">
+                                        <span class="date">Aug 15, 2026</span>
+                                        <span class="icon">📥</span>
+                                    </div>
+                                </div>
+                                <div class="note-card">
+                                    <div class="note-header">
+                                        <span class="tag ph-tag">Cloud</span>
+                                        <span class="icon">🔖</span>
+                                    </div>
+                                    <h4>Azure Resource Groups Fundamentals</h4>
+                                    <div class="note-footer">
+                                        <span class="date">Aug 12, 2026</span>
+                                        <span class="icon">📥</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!--  NEW 4. Upcoming Tasks  -->
+                        <div class="widget-section">
+                            <h3 class="section-title">Upcoming Tasks</h3>
+                            <div class="list-card">
+                                <div class="task-item border-bottom">
+                                    <input type="checkbox" class="task-checkbox">
+                                    <div class="task-text">
+                                        <h4>Operating Systems Viva</h4>
+                                        <p>Tomorrow</p>
+                                    </div>
+                                    <span class="status-dot dot-red"></span>
+                                </div>
+                                <div class="task-item border-bottom">
+                                    <input type="checkbox" class="task-checkbox">
+                                    <div class="task-text">
+                                        <h4>Submit DOM manipulation assignment</h4>
+                                        <p>Aug 28, 2026</p>
+                                    </div>
+                                    <span class="status-dot dot-green"></span>
+                                </div>
+                                <div class="task-item">
+                                    <input type="checkbox" class="task-checkbox">
+                                    <div class="task-text">
+                                        <h4>Group project sync session</h4>
+                                        <p>Aug 30, 2026</p>
+                                    </div>
+                                    <span class="status-dot dot-blue"></span>
+                                </div>
+                            </div>
+                        </div>
+                     </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
